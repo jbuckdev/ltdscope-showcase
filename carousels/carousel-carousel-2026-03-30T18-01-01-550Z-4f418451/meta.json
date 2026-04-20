@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Kobe 11 Protro",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-30T18:01:12.882Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "The shoe Kobe wore for 60 points in his final game. It's coming back.",
+  "hashtags": [
+    "#LTDVault",
+    "#KobeBryant",
+    "#MambaDay",
+    "#Kobe11",
+    "#SneakerHistory"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-kobe-11-elite-protro-fade-to-black/"
+}

@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Air Max 90s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-29T12:00:45.546Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike takes the Ultramarine legacy and puts it on the Air Max 90. Summer 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax90",
+    "#Ultramarine",
+    "#NikeSneakers",
+    "#SneakerDrop2026"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-max-90-ultramarine-iu0767-001/"
+}

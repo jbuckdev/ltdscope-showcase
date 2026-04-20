@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Diamond Turf 2s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-31T04:00:45.383Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Deion's origin story told in blue and white. April 4th. $170.",
+  "hashtags": [
+    "#LTDVault",
+    "#DiamondTurf2",
+    "#DeionSanders",
+    "#NikeSNKRS",
+    "#SneakerDrop"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-diamond-turf-2-royals-ii7080-100/"
+}

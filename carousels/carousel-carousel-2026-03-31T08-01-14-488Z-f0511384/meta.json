@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-31T08:01:24.672Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Dunk Low Hemp Pack drops Summer 2026. Two colorways. One woven texture.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerDrop",
+    "#HempPack"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-dunk-low-hemp-pack-ii7078-200-ii7078-201/"
+}

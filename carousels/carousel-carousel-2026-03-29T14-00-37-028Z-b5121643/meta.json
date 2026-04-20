@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Jordan 10s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-29T14:00:45.849Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "The Jordan 10 Powder Blue. Born in 94, still relevant today.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirJordan10",
+    "#JordanRetro",
+    "#SneakerHistory",
+    "#KicksOnFire"
+  ],
+  "source_url": "https://sneakerbardetroit.com/air-jordan-10-powder-blue-2014/"
+}

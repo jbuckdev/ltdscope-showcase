@@ -1,0 +1,23 @@
+{
+  "shoe_name": "GT Cut 4s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-31T16:00:48.669Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike sends the GT Cut 4s into orbit with the CHBL Galaxy Pack. Summer 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#GTCut4",
+    "#NikeBasketball",
+    "#GalaxyPack",
+    "#SneakerDrop"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-gt-cut-4-chbl-galaxy-pack/"
+}

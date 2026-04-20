@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Air Max 90s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-01T14:00:37.859Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "The Air Max 90 doing the most by doing the least. Deep Royal hits.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax90",
+    "#NikeSneakers",
+    "#SneakerDetails",
+    "#AirMaxDaily"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-max-90-coconut-milk-deep-royal-blue-ir1950-100/"
+}

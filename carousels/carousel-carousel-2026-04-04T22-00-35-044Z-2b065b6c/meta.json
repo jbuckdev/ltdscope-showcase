@@ -1,0 +1,24 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-04T22:00:44.379Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Dunk Low Hydrogen Blue is the clean summer cop you didn't know you needed.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerDrop2026",
+    "#HydrogenBlue"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-dunk-low-hydrogen-blue-hf5441-404/",
+  "source_name": "SneakerBarDetroit"
+}

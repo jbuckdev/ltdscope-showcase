@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Sabrina 3s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-27T02:00:43.384Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Sabrina 3 What The drops April 1 on SNKRS for $145.",
+  "hashtags": [
+    "#LTDVault",
+    "#Sabrina3",
+    "#WhatThe",
+    "#NikeBasketball",
+    "#SneakerDrop"
+  ]
+}

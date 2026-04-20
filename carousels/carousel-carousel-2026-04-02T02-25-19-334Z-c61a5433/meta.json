@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Mind 001s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-02T02:25:27.524Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Mind 001 Geode Teal drops April 2nd. Last time these sold out fast.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeMind001",
+    "#NikeMule",
+    "#SneakerDrop",
+    "#NewNike"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-mind-001-geode-teal/"
+}

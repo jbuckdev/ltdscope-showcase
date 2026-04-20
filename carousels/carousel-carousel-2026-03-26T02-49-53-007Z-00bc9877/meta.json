@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Diamond Turf 2s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-26T02:50:03.072Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Deion's origin story. Now in sneaker form. Diamond Turf 2 Royals incoming.",
+  "hashtags": [
+    "#LTDVault",
+    "#DiamondTurf",
+    "#DeionSanders",
+    "#NikeRetro",
+    "#SneakerDrop"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Stan Smith Freizit",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-30T10:00:55.180Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Spongebob x adidas Stan Smith Freizit Black. $140. Dropping Nov 15.",
+  "hashtags": [
+    "#LTDVault",
+    "#adidasStanSmith",
+    "#SpongebobxAdidas",
+    "#StanSmithFreizit",
+    "#SneakerCollab"
+  ],
+  "source_url": "https://www.nicekicks.com/spongebob-squarepants-adidas-stan-smith-freizit-black-jq6779/"
+}

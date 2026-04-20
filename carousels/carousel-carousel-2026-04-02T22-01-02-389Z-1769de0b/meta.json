@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Air Max 90s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-02T22:01:12.254Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Air Max 90 Metallic Pack is live. Rose Gold and Chrome at $160.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax90",
+    "#NikeAirMax",
+    "#SneakerRelease",
+    "#MetallicPack"
+  ]
+}

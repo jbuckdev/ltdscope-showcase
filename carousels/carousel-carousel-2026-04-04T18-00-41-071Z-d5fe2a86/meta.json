@@ -1,0 +1,24 @@
+{
+  "shoe_name": "Nike Caitlin 1",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-04T18:00:49.094Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Caitlin Clark's first signature shoe drops Holiday 2026. $140 retail. Big claims on the tech.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeCaitlin1",
+    "#CaitlinClark",
+    "#BasketballSneakers",
+    "#SneakerRelease2026"
+  ],
+  "source_url": "https://sneakerbardetroit.com/caitlin-clark-nike-signature-shoe-holiday-2026/",
+  "source_name": "SneakerBarDetroit"
+}

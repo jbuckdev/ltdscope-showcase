@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Air Max 1s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T10:00:50.850Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike brings Dia de los Muertos and Padres energy to the Air Max 1. May 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax1",
+    "#SneakerCollab",
+    "#NikeBaseball",
+    "#SneakerDrop2026"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-max-1-san-diego-padres-iq2847-400/"
+}

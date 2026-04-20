@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T22:00:48.089Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Dunk Low SE Light Bone drops with a woven build you have to see up close.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerDrop",
+    "#WovennSneakers"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-dunk-low-retro-se-light-bone-pilgrim-ii7078-001/"
+}

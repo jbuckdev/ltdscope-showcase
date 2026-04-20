@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T06:00:42.905Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Sail and Crimson Dunks just proved simple always wins. Full details at the link.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerDrop",
+    "#KicksOfTheDay"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-dunk-low-sail-light-crimson-io4244-103/"
+}

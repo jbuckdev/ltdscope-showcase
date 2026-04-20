@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Sabrina 3s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-02T20:01:45.933Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Sabrina 3 WNBA 30th Anniversary pack is here and its clean",
+  "hashtags": [
+    "#LTDVault",
+    "#Sabrina3",
+    "#WNBA30",
+    "#NikeBasketball",
+    "#SneakerDrop"
+  ]
+}

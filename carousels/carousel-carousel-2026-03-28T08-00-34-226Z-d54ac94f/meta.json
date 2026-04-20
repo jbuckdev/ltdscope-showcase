@@ -1,0 +1,23 @@
+{
+  "shoe_name": "AF1 Stadium Green",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T08:00:44.512Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike AF1 Stadium Green drops April 10 on SNKRS for $130",
+  "hashtags": [
+    "#LTDVault",
+    "#AirForce1",
+    "#NikeSNKRS",
+    "#SneakerDrop",
+    "#AF1Collection"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-force-1-low-stadium-green-ib6834-300/"
+}

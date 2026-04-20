@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-26T22:00:42.568Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike Dunk Low Metal Eyelet Swoosh is the subtle flex of Summer 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerNews",
+    "#Summer2026Sneakers"
+  ]
+}

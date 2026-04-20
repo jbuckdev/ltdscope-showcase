@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Ja 3 Jelly Bean",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-30T02:01:00.047Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Ja 3 Jelly Bean drops Dec 20 for $135. Candy-inspired and personal.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeJa3",
+    "#JaMorant",
+    "#BasketballSneakers",
+    "#SneakerDrop"
+  ],
+  "source_url": "https://www.nicekicks.com/nike-ja-3-bright-pink-hf2793-601/"
+}

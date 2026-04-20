@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Jordan 10 Martin",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-30T00:00:56.475Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "The Jordan 10 collab that existed but never released. Both samples now revealed.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirJordan10",
+    "#SampleSzn",
+    "#Uncirculated",
+    "#SneakerHistory"
+  ],
+  "source_url": "https://sneakerbardetroit.com/air-jordan-10-martin-samples/"
+}

@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Dunks",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T20:00:43.355Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Sail leather. Vast Grey suede. One subtle metallic detail. Summer 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeDunk",
+    "#DunkLow",
+    "#SneakerDrop",
+    "#KicksCommunity"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-dunk-low-se-sail-vast-grey-io4244-105/"
+}

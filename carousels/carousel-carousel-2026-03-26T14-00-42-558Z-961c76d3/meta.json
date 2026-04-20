@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Air Max 95 Golf",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-26T14:00:52.764Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike's AM95 Golf Spruce Fog is the quiet colorway of the year.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax95",
+    "#NikeGolf",
+    "#SneakerDrop",
+    "#NikeAirMax"
+  ]
+}

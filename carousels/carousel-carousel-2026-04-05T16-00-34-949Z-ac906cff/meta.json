@@ -1,0 +1,24 @@
+{
+  "shoe_name": "Air Max 90 Hypervenom",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-05T16:00:43.349Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike brought Neymar's 2013 cleats back as an Air Max 90. $150. May 21.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirMax90",
+    "#Hypervenom",
+    "#NikeFootball",
+    "#WorldCup2026"
+  ],
+  "source_url": "https://hypebeast.com/2026/4/nike-air-max-90-hypervenom-channels-neymars-iconic-2013-football-boots",
+  "source_name": "Hypebeast"
+}

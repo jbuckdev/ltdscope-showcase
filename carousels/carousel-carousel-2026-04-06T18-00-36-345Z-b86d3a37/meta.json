@@ -1,0 +1,24 @@
+{
+  "shoe_name": "Vans Slip-Ons",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-06T18:00:47.093Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Vans goes premium. Quilted, elevated, and Don C inspired. These are different.",
+  "hashtags": [
+    "#LTDVault",
+    "#VansSlipOn",
+    "#SneakerCulture",
+    "#PremiumSneakers",
+    "#DonC"
+  ],
+  "source_url": "https://sneakerbardetroit.com/vans-slip-on-premium-quilted/",
+  "source_name": "SneakerBarDetroit"
+}

@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Jordan 5s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-02T10:01:32.880Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Jordan 5 Black/University Blue returns June 20, 2026. $220 retail.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirJordan5",
+    "#Jordan5",
+    "#SneakerRelease",
+    "#JordanRetro"
+  ],
+  "source_url": "https://sneakerbardetroit.com/air-jordan-5-black-university-blue-2026/"
+}

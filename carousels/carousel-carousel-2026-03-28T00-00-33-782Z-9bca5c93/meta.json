@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Air Force 1 Low",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-28T00:00:43.731Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike AF1 Low Heat Map is coming for Summer 2026. Full details at the link.",
+  "hashtags": [
+    "#LTDVault",
+    "#NikeAirForce1",
+    "#AF1",
+    "#SneakerNews",
+    "#NikeSummer2026"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-air-force-1-low-heat-map-ib6834-001/"
+}

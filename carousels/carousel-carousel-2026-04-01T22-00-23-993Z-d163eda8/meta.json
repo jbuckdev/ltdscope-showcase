@@ -1,0 +1,23 @@
+{
+  "shoe_name": "LeBron 23s",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-01T22:00:34.701Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "LeBron's first championship finally has a shoe. Dreams and Nightmares, Summer 2026.",
+  "hashtags": [
+    "#LTDVault",
+    "#LeBron23",
+    "#NikeLeBron",
+    "#SneakerRelease2026",
+    "#KingJames"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-lebron-23-dreams-and-nightmares/"
+}

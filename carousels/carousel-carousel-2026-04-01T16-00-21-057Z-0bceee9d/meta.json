@@ -1,0 +1,23 @@
+{
+  "shoe_name": "Jordan 12 Bloodline",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-01T16:00:28.947Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Jordan 12 Bloodline is officially coming. Black, red, and built different.",
+  "hashtags": [
+    "#LTDVault",
+    "#Jordan12",
+    "#Bloodline",
+    "#JordanBrand",
+    "#SneakerRelease2026"
+  ],
+  "source_url": "https://sneakerbardetroit.com/air-jordan-12-bloodline/"
+}

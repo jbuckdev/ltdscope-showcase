@@ -1,0 +1,24 @@
+{
+  "shoe_name": "Kobe 3 Lows",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-04-04T10:00:45.268Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike made a Final Four PE nobody can buy. Of course they did.",
+  "hashtags": [
+    "#LTDVault",
+    "#KobeProtro",
+    "#SneakerPE",
+    "#FinalFour",
+    "#NikeBasketball"
+  ],
+  "source_url": "https://sneakerbardetroit.com/nike-kobe-3-low-protro-final-four-pe/",
+  "source_name": "SneakerBarDetroit"
+}

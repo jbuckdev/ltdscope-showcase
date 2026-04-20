@@ -1,0 +1,22 @@
+{
+  "shoe_name": "Reebok Brutus Low",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-26T02:53:40.949Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Black and yellow needs no introduction. Brutus Low drops April 2nd.",
+  "hashtags": [
+    "#LTDVault",
+    "#ReebokBrutus",
+    "#SneakerDrop",
+    "#ReebokVintage",
+    "#SneakerCommunity"
+  ]
+}

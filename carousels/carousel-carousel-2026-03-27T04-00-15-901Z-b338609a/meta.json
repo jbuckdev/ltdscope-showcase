@@ -1,0 +1,22 @@
+{
+  "shoe_name": "AF1 Patent Pack",
+  "template": "news-drop",
+  "slides": 6,
+  "rendered_at": "2026-03-27T04:00:25.720Z",
+  "files": [
+    "slide-01-hook.png",
+    "slide-02-details.png",
+    "slide-03-product_1.png",
+    "slide-04-product_2.png",
+    "slide-05-context.png",
+    "slide-06-cta.png"
+  ],
+  "caption": "Nike AF1 Patent Leather Pack drops April 9 on SNKRS. $120. Three ways to win.",
+  "hashtags": [
+    "#LTDVault",
+    "#AirForce1",
+    "#AF1",
+    "#SNKRSAlert",
+    "#PatentLeather"
+  ]
+}
